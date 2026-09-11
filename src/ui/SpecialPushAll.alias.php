@@ -125,12 +125,17 @@ $specialPageAliases['vi'] = [
 	'PushAll' => [ 'Đẩy' ],
 ];
 
-/** Simplified Chinese (中文（简体）‎) */
+/** Chinese (中文) */
+$specialPageAliases['zh'] = [
+	'PushAll' => [ 'PushAll' ],
+];
+
+/** Simplified Chinese (中文（简体）) */
 $specialPageAliases['zh-hans'] = [
 	'PushAll' => [ '推送' ],
 ];
 
-/** Traditional Chinese (中文（繁體）‎) */
+/** Traditional Chinese (中文（繁體）) */
 $specialPageAliases['zh-hant'] = [
 	'PushAll' => [ '推播' ],
 ];
