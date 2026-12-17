@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"pushall-legend-chartreuse": "دور دراز صفحہ/فائل پہلے ای تازہ تھی ڳئی ہے۔ کرݨ کیتے کجھ کائنی۔",
 	"pushall-tools-header": "اوزار",
 	"pushall-tools-header-contents": "شامل حصے",
 	"pushall-tools-header-check": "پڑتال",
