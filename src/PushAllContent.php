@@ -295,19 +295,20 @@ class PushAllContent {
 		if ( $title ) {
 			$resultDb = null;
 			$pageSet[$title->getPrefixedText()] = true;
-				$resultDb = $dbr->select(
-				[ 'page', 'imagelinks' ],
-					[ NS_FILE . ' AS namespace', 'il_to AS title' ],
-					[
+			$resultDb = $dbr->select(
+				[ 'page', 'imagelinks', 'linktarget' ],
+				[ NS_FILE . ' AS namespace', 'lt_title AS title' ],
+				[
 					'page_namespace' => $title->getNamespace(),
 					'page_title' => $title->getDBkey()
-					],
+				],
 				__METHOD__,
 				[],
-					[
-					'imagelinks' => [ 'INNER JOIN', [ 'page_id=il_from', 'page_namespace=il_from_namespace' ] ]
+				[
+					'imagelinks' => [ 'INNER JOIN', [ 'page_id=il_from', 'page_namespace=il_from_namespace' ] ],
+					'linktarget' => [ 'INNER JOIN', 'il_target_id=lt_id' ]
 				]
-				);
+			);
 			if ( $resultDb ) {
 				foreach ( $resultDb as $row ) {
 					$rowTitle = Title::makeTitle( $row->namespace, $row->title );
