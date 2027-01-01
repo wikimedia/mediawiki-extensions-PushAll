@@ -2,9 +2,13 @@
 	"@metadata": {
 		"authors": [
 			"Jeeputer",
+			"LProfo",
 			"Rulebased"
 		]
 	},
 	"apihelp-pushall-param-target": "نام ویکی مقصد",
-	"pushall-tools-header-subpages": "زیرصفحه‌ها"
+	"pushall-tools-header-subpages": "زیرصفحه‌ها",
+	"pushall-special-page-action-field-button": "افزودن",
+	"pushall-special-category-action-field-button": "افزودن",
+	"pushall-special-namespace-action-field-button": "افزودن"
 }
